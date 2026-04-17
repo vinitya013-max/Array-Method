@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        const users = [
+            { name: "Rahul", age: 22 },
+            { name: "Amit", age: 25 },
+            { name: "meet", age: 20 }
+        ];
+
+        const names = users.map(function (user) {
+            return user.name;
+        });
+
+        console.log(names);
+        document.write(names);
+    </script>
+</body>
+
+</html>
